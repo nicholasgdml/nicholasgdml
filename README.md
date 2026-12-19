@@ -8,21 +8,23 @@
   <a href="https://github.com/nicholasgdml?tab=repositories"><strong>Repositórios</strong></a>
 </p>
 
-## Desenvolvimento com IA
+## Oi, eu sou o Nicholas! 👋
 
-Em 2022, publiquei aqui [meu primeiro site em HTML e CSS](https://github.com/nicholasgdml/my-first-site-html-css). Hoje estudo como coordenar **agentes de IA** no desenvolvimento de software.
+Sou de Mairinque, no interior de São Paulo, e trabalho com vendas. Hoje estudo **Python** e estou em busca da minha primeira oportunidade como desenvolvedor.
 
-Com `Codex` e `Claude Code`, estou aprendendo a dividir uma ideia em tarefas, revisar o código gerado e testar o resultado com situações do dia a dia.
+Se você puxar assunto sobre carros, a conversa vai longe. O assunto aparece até nos meus primeiros exercícios de Python. Em um deles, [calculei o aluguel de um carro em quatro linhas de código](https://github.com/nicholasgdml/exercicioscursoemvideo-python/blob/main/ex_python_mundo1/ex015.py).
+
+Também estudo **desenvolvimento com IA**. Com `Codex` e `Claude Code`, estou aprendendo a dividir o trabalho entre agentes. Gosto de pedir a um deles que implemente uma ideia e a outro que procure situações em que ela pode falhar.
 
 ## O que estou construindo
 
 ### Gestão de aulas
 
-Estou criando um sistema para uma escola de inglês. Quero que a professora possa remarcar uma aula e atualizar o convite na agenda sem perder o link do Google Meet.
+A ideia surgiu ao acompanhar de perto a rotina de uma escola de inglês. Estou desenvolvendo um sistema para que a professora possa remarcar uma aula e atualizar o convite na agenda sem perder o link do Google Meet.
 
 ### Finanças pessoais
 
-Quando pago uma conta e divido o valor com amigos, meu extrato mostra o total. No app que estou desenvolvendo, quero ver quanto gastei de fato, quem já me reembolsou e quanto falta receber.
+Quando pago a conta e divido o valor com amigos, meu extrato mostra o total. Estou criando um app para ver quanto gastei de fato, quem já me reembolsou e quanto falta receber.
 
 <details>
 <summary><strong>Como eu testaria essa divisão?</strong></summary>
@@ -38,3 +40,5 @@ Imagine que eu paguei R$ 90 por um jantar com dois amigos. A parte de cada um é
 Minha parte continua em **R$ 30**. Cada Pix reduz o valor a receber e fica registrado como reembolso.
 
 </details>
+
+[Meus exercícios de Python](https://github.com/nicholasgdml/exercicioscursoemvideo-python) · [Meu primeiro site](https://github.com/nicholasgdml/my-first-site-html-css)
