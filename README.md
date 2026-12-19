@@ -1,41 +1,40 @@
-<div align="center">
-  <a href="https://br.linkedin.com/in/nicholasgdml" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
-  <a href="mailto:nicholasgdml12@outlook.com">
-    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="email logo" />
-  </a>
-</div>
+![Nicholas Leal — carro esportivo com a cidade ao pôr do sol, em pixel art](./nicholas-leal.webp)
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicholasgdml/"><strong>LinkedIn</strong></a>
+  ·
+  <a href="mailto:nicholasgdml12@outlook.com"><strong>E-mail</strong></a>
+  ·
+  <a href="https://github.com/nicholasgdml?tab=repositories"><strong>Repositórios</strong></a>
+</p>
 
-<h1 align="center">👋 Olá, eu sou o Nicholas!</h1>
+## Desenvolvimento com IA
 
-### 💻 Sobre mim
-Sou de **Mairinque - SP**, tenho 20 anos e sou apaixonado por tecnologia desde cedo.  
-Atualmente, estou focado em **desenvolvimento Backend com Java**, buscando sempre evoluir com boas práticas, estruturas sólidas e soluções escaláveis para problemas reais.  
+Em 2022, publiquei aqui [meu primeiro site em HTML e CSS](https://github.com/nicholasgdml/my-first-site-html-css). Hoje estudo como coordenar **agentes de IA** no desenvolvimento de software.
 
-- ⚡ Gosto de transformar ideias em **código funcional e limpo**.  
-- 🚀 Estou em busca da **minha primeira oportunidade como Dev Backend** para colocar em prática o que venho estudando.  
-- 📚 Além de Java, tenho contato com Python, HTML, CSS e Git, sempre tentando unir teoria e prática.  
-- 🔎 Curiosidade e aprendizado contínuo são meu combustível.  
+Com `Codex` e `Claude Code`, estou aprendendo a dividir uma ideia em tarefas, revisar o código gerado e testar o resultado com situações do dia a dia.
 
----
+## O que estou construindo
 
-### 🛠️ Tecnologias e Ferramentas
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java logo" />
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python logo" />
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML logo" />
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS logo" />
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git logo" />
-</div>
+### Gestão de aulas
 
----
+Estou criando um sistema para uma escola de inglês. Quero que a professora possa remarcar uma aula e atualizar o convite na agenda sem perder o link do Google Meet.
 
-✨ “Pequenos avanços todos os dias constroem grandes resultados.”  
-🔮 “A forma mais fácil de prever o futuro é moldando ele.”  
+### Finanças pessoais
+
+Quando pago uma conta e divido o valor com amigos, meu extrato mostra o total. No app que estou desenvolvendo, quero ver quanto gastei de fato, quem já me reembolsou e quanto falta receber.
+
+<details>
+<summary><strong>Como eu testaria essa divisão?</strong></summary>
+
+Imagine que eu paguei R$ 90 por um jantar com dois amigos. A parte de cada um é R$ 30. Eu pediria ao agente que conferisse os valores após cada etapa.
+
+| Momento | Meu gasto | A receber |
+| --- | ---: | ---: |
+| Paguei a conta | R$ 30 | R$ 60 |
+| Primeiro Pix | R$ 30 | R$ 30 |
+| Segundo Pix | R$ 30 | R$ 0 |
+
+Minha parte continua em **R$ 30**. Cada Pix reduz o valor a receber e fica registrado como reembolso.
+
+</details>
