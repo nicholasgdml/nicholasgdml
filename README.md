@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/nicholasgdml/"><strong>LinkedIn</strong></a>
   ·
-  <a href="mailto:nicholasgdml12@outlook.com"><strong>E-mail</strong></a>
+  <a href="mailto:nicholasgdml@gmail.com"><strong>E-mail</strong></a>
   ·
   <a href="https://github.com/nicholasgdml?tab=repositories"><strong>Repositórios</strong></a>
 </p>
