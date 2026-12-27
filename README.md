@@ -1,4 +1,4 @@
-![Nicholas Leal — carro esportivo com a cidade ao pôr do sol, em pixel art](./nicholas-leal.webp)
+<img src="./assets/banner.png" width="100%" alt="Nicholas Leal e seu mascote, um gato de capuz azul com a orelha pixelada" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nicholasgdml/"><strong>LinkedIn</strong></a>
@@ -18,11 +18,11 @@ Também estudo **desenvolvimento com IA**. Com `Codex` e `Claude Code`, estou ap
 
 ## O que estou construindo
 
-### Gestão de aulas
+### <img src="./assets/agenda.svg" width="22" height="22" align="absmiddle" alt="" /> Gestão de aulas
 
 A ideia surgiu ao acompanhar de perto a rotina de uma escola de inglês. Estou desenvolvendo um sistema para que a professora possa remarcar uma aula e atualizar o convite na agenda sem perder o link do Google Meet.
 
-### Finanças pessoais
+### <img src="./assets/financas.svg" width="22" height="22" align="absmiddle" alt="" /> Finanças pessoais
 
 Quando pago a conta e divido o valor com amigos, meu extrato mostra o total. Estou criando um app para ver quanto gastei de fato, quem já me reembolsou e quanto falta receber.
 
