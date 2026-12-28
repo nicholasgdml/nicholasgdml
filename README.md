@@ -10,26 +10,39 @@
 
 ## Oi, eu sou o Nicholas! 👋
 
-Sou de Mairinque, no interior de São Paulo, e trabalho com vendas. Hoje estudo **Python** e estou em busca da minha primeira oportunidade como desenvolvedor.
+Trabalho com vendas em Mairinque, no interior de São Paulo, estudo **Python** e busco minha primeira vaga como desenvolvedor.
 
-Se você puxar assunto sobre carros, a conversa vai longe. O assunto aparece até nos meus primeiros exercícios de Python. Em um deles, [calculei o aluguel de um carro em quatro linhas de código](https://github.com/nicholasgdml/exercicioscursoemvideo-python/blob/main/ex_python_mundo1/ex015.py).
+Gosto de criar coisas que vou usar no dia seguinte. Dois dos meus projetos nasceram em casa, acompanhando a rotina de uma escola de inglês e tentando entender quanto ia sobrar depois de pagar as contas.
 
-Também estudo **desenvolvimento com IA**. Com `Codex` e `Claude Code`, estou aprendendo a dividir o trabalho entre agentes. Gosto de pedir a um deles que implemente uma ideia e a outro que procure situações em que ela pode falhar.
+## Projetos que uso no dia a dia
 
-## O que estou construindo
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/nicholasgdml/speak-yourself"><img src="https://raw.githubusercontent.com/nicholasgdml/speak-yourself/main/gestao.png" width="100%" alt="Visão mensal da escola com matrículas e aulas por semana" /></a>
+  <h3><a href="https://github.com/nicholasgdml/speak-yourself">Speak Yourself</a></h3>
+  <p>Como acompanhar as turmas e ainda dar conta das cobranças? Reuni agenda, frequência, matrículas e recibos em um sistema para a escola.</p>
+  <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/nicholasgdml/orbia"><img src="https://raw.githubusercontent.com/nicholasgdml/orbia/main/saldos.png" width="100%" alt="Painel financeiro com saldo disponível e projeção diária" /></a>
+  <h3><a href="https://github.com/nicholasgdml/orbia">Orbia</a></h3>
+  <p>Uso o Orbia para ver quanto vai sobrar até o próximo pagamento. Ele considera as faturas por vencimento e acompanha os acertos de despesas divididas.</p>
+  <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>SQLite</code></p>
+</td>
+</tr>
+</table>
 
-### <img src="./assets/agenda.svg" width="22" height="22" align="absmiddle" alt="" /> [Speak Yourself · Gestão de aulas](https://github.com/nicholasgdml/speak-yourself)
+*As telas mostram dados fictícios. Clique em cada imagem para conhecer o projeto.*
 
-A ideia surgiu ao acompanhar de perto a rotina de uma escola de inglês. Estou desenvolvendo um sistema para que a professora possa remarcar uma aula e atualizar o convite na agenda sem perder o link do Google Meet.
+### [Dev Studio](https://github.com/nicholasgdml/dev-studio) · Como trabalho com IA
 
-### <img src="./assets/financas.svg" width="22" height="22" align="absmiddle" alt="" /> [Orbia · Finanças pessoais](https://github.com/nicholasgdml/orbia)
-
-Quando pago a conta e divido o valor com amigos, meu extrato mostra o total. Estou criando um app para ver quanto gastei de fato, quem já me reembolsou e quanto falta receber.
+Organizei sete perfis de agentes no Orca para usar com **Codex** e **Claude Code**. Escolho quem participa de acordo com a tarefa. Quando o Forge implementa uma regra no Orbia, por exemplo, peço ao Sentinel que procure um caso em que ela possa falhar.
 
 <details>
-<summary><strong>Como eu testaria essa divisão?</strong></summary>
+<summary><strong>Exemplo do Orbia · Quem ainda me deve o jantar?</strong></summary>
 
-Imagine que eu paguei R$ 90 por um jantar com dois amigos. A parte de cada um é R$ 30. Eu pediria ao agente que conferisse os valores após cada etapa.
+Imagine que eu paguei R$ 90 por um jantar com dois amigos. A parte de cada um é R$ 30. O teste é conferir se cada Pix reduz só o valor a receber.
 
 | Momento | Meu gasto | A receber |
 | --- | ---: | ---: |
@@ -37,13 +50,14 @@ Imagine que eu paguei R$ 90 por um jantar com dois amigos. A parte de cada um é
 | Primeiro Pix | R$ 30 | R$ 30 |
 | Segundo Pix | R$ 30 | R$ 0 |
 
-Minha parte continua em **R$ 30**. Cada Pix reduz o valor a receber e fica registrado como reembolso.
+Se meu gasto cair para zero depois do segundo Pix, encontrei um bug. Minha parte do jantar continua sendo **R$ 30**.
 
 </details>
 
-### [Dev Studio · Agentes de IA no Orca](https://github.com/nicholasgdml/dev-studio)
+[Ver o guia de instalação do Dev Studio →](https://github.com/nicholasgdml/dev-studio#instalação)
 
-Organizei sete perfis para trabalhar nos meus projetos. Quando aparece um bug, por exemplo, o Atlas define como reproduzi-lo, o Forge implementa a correção e o Sentinel procura casos que podem ter passado despercebidos. [Veja como instalar](https://github.com/nicholasgdml/dev-studio#instalação).
+## Onde comecei
+
+Se você puxar assunto sobre carros, a conversa vai longe. O assunto aparece até nos meus primeiros exercícios de Python. Em um deles, [calculei o aluguel de um carro em quatro linhas de código](https://github.com/nicholasgdml/exercicioscursoemvideo-python/blob/main/ex_python_mundo1/ex015.py).
 
 [Meus exercícios de Python](https://github.com/nicholasgdml/exercicioscursoemvideo-python) · [Meu primeiro site](https://github.com/nicholasgdml/my-first-site-html-css)
-
