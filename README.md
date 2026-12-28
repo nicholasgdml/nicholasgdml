@@ -39,25 +39,6 @@ Gosto de criar coisas que vou usar no dia seguinte. Dois dos meus projetos nasce
 
 Organizei sete perfis de agentes no Orca para usar com **Codex** e **Claude Code**. Escolho quem participa de acordo com a tarefa. Quando o Forge implementa uma regra no Orbia, por exemplo, peço ao Sentinel que procure um caso em que ela possa falhar.
 
-<details>
-<summary><strong>Exemplo do Orbia · Quem ainda me deve o jantar?</strong></summary>
-
-Imagine que eu paguei R$ 90 por um jantar com dois amigos. A parte de cada um é R$ 30. O teste é conferir se cada Pix reduz só o valor a receber.
-
-| Momento | Meu gasto | A receber |
-| --- | ---: | ---: |
-| Paguei a conta | R$ 30 | R$ 60 |
-| Primeiro Pix | R$ 30 | R$ 30 |
-| Segundo Pix | R$ 30 | R$ 0 |
-
-Se meu gasto cair para zero depois do segundo Pix, encontrei um bug. Minha parte do jantar continua sendo **R$ 30**.
-
-</details>
-
 [Ver o guia de instalação do Dev Studio →](https://github.com/nicholasgdml/dev-studio#instalação)
-
-## Onde comecei
-
-Se você puxar assunto sobre carros, a conversa vai longe. O assunto aparece até nos meus primeiros exercícios de Python. Em um deles, [calculei o aluguel de um carro em quatro linhas de código](https://github.com/nicholasgdml/exercicioscursoemvideo-python/blob/main/ex_python_mundo1/ex015.py).
 
 [Meus exercícios de Python](https://github.com/nicholasgdml/exercicioscursoemvideo-python) · [Meu primeiro site](https://github.com/nicholasgdml/my-first-site-html-css)
